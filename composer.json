@@ -13,12 +13,6 @@
     ],
     "minimum-stability": "stable",
     "prefer-stable": true,
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/msstc4php/vo-base"
-        }
-    ],
     "require": {
         "php": ">=8.4",
         "msstc4php/vo-base": "^1.4",

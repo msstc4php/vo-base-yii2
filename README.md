@@ -9,18 +9,8 @@ on security advisories).
 
 ## Install
 
-Neither this package nor the core is on Packagist yet, so register both GitHub repositories:
-
-```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base" },
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base-yii2" }
-    ],
-    "require": {
-        "msstc4php/vo-base-yii2": "^1.0"
-    }
-}
+```bash
+composer require msstc4php/vo-base-yii2:^1.0
 ```
 
 `yiisoft/yii2` needs its `bower-asset/*` packages; a Yii 2 application already has them (asset-packagist or the
