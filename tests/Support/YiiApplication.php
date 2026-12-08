@@ -21,7 +21,9 @@ trait YiiApplication
     protected function createApplication(): void
     {
         // PHPUnit owns the error handlers; Yii would otherwise install its own and keep them.
-        \defined('YII_ENABLE_ERROR_HANDLER') || \define('YII_ENABLE_ERROR_HANDLER', false);
+        if (!\defined('YII_ENABLE_ERROR_HANDLER')) {
+            \define('YII_ENABLE_ERROR_HANDLER', false);
+        }
         // Yii.php is not autoloadable: an application requires it from its entry script.
         require_once \dirname(__DIR__, 2) . '/vendor/yiisoft/yii2/Yii.php';
 
